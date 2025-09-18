@@ -1,0 +1,36 @@
+# --- General ---
+.DS_Store
+
+# --- Python / Django ---
+# Virtual Environment
+venv/
+*.pyc
+__pycache__/
+
+# Database
+# VERY IMPORTANT: Do not commit your database file
+db.sqlite3
+
+# Environment Variables
+# VERY IMPORTANT: Never commit your secret keys
+.env
+
+# --- Node.js / React ---
+# Node modules folder
+frontend/node_modules/
+
+# Build folder
+frontend/build/
+
+# Log files
+frontend/npm-debug.log*
+frontend/yarn-debug.log*
+frontend/yarn-error.log*
+
+# --- IDE Files ---
+.vscode/
+.idea/
+package.json
+package-lock.json
+yarn.lock
+
